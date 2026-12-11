@@ -18,7 +18,7 @@ var EXTRAS = [
   { group: "В продаже", name: "Банная шапка", price: "250 ₽" },
   { group: "В продаже", name: "Веник", note: "дуб, берёза, пихта", price: "600 ₽" },
   { group: "Аренда", name: "Халат, простыня, полотенце", note: "за штуку", price: "250 ₽" },
-  { group: "К столу", name: "Самовар", price: "1 500 ₽" },
+  { group: "К столу", name: "Самовар", price: "2 000 ₽" },
   { group: "К столу", name: "Чай", price: "500 ₽" },
   { group: "Огонь", name: "Камин", note: "ведро дров", price: "700 ₽", only: ["nizhnyaya", "bolshaya"] },
   { group: "Огонь", name: "Костёр у реки", price: "1 000 ₽", only: ["nizhnyaya"] },

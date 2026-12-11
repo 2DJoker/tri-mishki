@@ -291,7 +291,7 @@
     var id = new URLSearchParams(location.search).get("id");
     var b = BATHS.filter(function (x) { return x.id === id; })[0];
     if (!b) { location.replace("bani.html"); return; }
-    document.title = b.name + " — Хутор Русский лес, Медвенка";
+    document.title = b.name + " на реке в Лапино — Хутор «Русский лес»";
     var feats = function (list) {
       return list.map(function (f, i) {
         return '<div class="feature"><span class="num">' + pad2(i + 1) + '</span><div><h3 class="feature__title">' + f.title + "</h3><p>" + f.text + "</p></div></div>";
@@ -353,7 +353,7 @@
     var r = ROOMS.filter(function (x) { return x.id === id; })[0];
     if (!r) { location.replace("index.html#rooms"); return; }
     var o = ROOMS.filter(function (x) { return x.id !== r.id; })[0];
-    document.title = r.name + " — Хутор Русский лес, Медвенка";
+    document.title = r.name + " у реки в Лапино — Хутор «Русский лес»";
     root.innerHTML =
       '<section class="hero hero--sm hero--page"><div class="hero__media">' + ph(r.img, r.name) + "</div>" +
       '<div class="hero__inner"><span class="eyebrow ember">' + r.eyebrow + "</span><h1>" + r.name + "</h1>" +
